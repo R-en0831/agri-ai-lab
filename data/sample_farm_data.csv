@@ -1,4 +1,4 @@
-date,crop,temperature, humidity, soil_moisture
+date,crop,temperature,humidity,soil_moisture
 2026-11-24,tomato,24.5,60,45
 2026-11-25,tomato,25.1,63,42
 2026-11-26,tomato,27.3,65,38
